@@ -115,7 +115,7 @@ const _recordGameSS2 = recordGame;
 recordGame = function (L, g, res) {
   const s = L && ssS(L), p = s && ssPlayer(L), xp0 = s ? s.xp : 0;
   _recordGameSS2(L, g, res);
-  if (!p || !res.box || (g.h !== p.tid && g.a !== p.tid)) return;
+  if (!p || !res.box || !res.box[p.id] || (g.h !== p.tid && g.a !== p.tid)) return;
   const b = res.box[p.id] || {}, home = g.h === p.tid, us = home ? g.hs : g.as, them = home ? g.as : g.hs, won = us > them;
   const perf = ssPerf(p, b), grade = ssGrade(perf), xp = s.xp - xp0;
   const dTrust = { 'A+': 6, A: 4, 'B+': 2, B: 1, C: -1, D: -4, F: -6 }[grade] + (won ? 1 : -1);

@@ -48,4 +48,4 @@ document.addEventListener('change', e => {
 });
 // the front office handles the roster for you when GM tools are hidden
 const _simWeekSSUI = simWeek;
-simWeek = function (L, inc) { if (ssFocus(L)) { const t = L.teams[L.userTid]; autoDepth(L, t); const p = ssPlayer(L); if (p && !p.inj) t.depth[p.pos] = [p.id, ...t.depth[p.pos].filter(id => id !== p.id)]; } return _simWeekSSUI(L, inc); };
+simWeek = function (L, inc) { if (ssFocus(L)) { const t = L.teams[L.userTid]; autoDepth(L, t); if (typeof ssPlaceDepth === 'function') ssPlaceDepth(L); } return _simWeekSSUI(L, inc); };

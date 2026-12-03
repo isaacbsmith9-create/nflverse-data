@@ -492,3 +492,16 @@ table.box td, table.box th { padding: 4px 8px; }
 .ssm-track { height: 10px; border-radius: 6px; background: rgba(255,255,255,.12); overflow: hidden; min-width: 80px; }
 .ssm-fill { height: 100%; border-radius: 6px; background: linear-gradient(90deg, #ffb81c, #ffd23f); }
 .ss-home .grow { min-width: 0; } .ss-home .ssmeter { max-width: 100% !important; grid-template-columns: auto 1fr 34px; }
+
+/* ---- superstar 3 ---- */
+.ssgoals { position: absolute; right: 12px; top: 64px; z-index: 6; background: rgba(8,12,18,.82); border: 1px solid rgba(255,255,255,.14); border-radius: 10px; padding: 8px 10px; font-size: 12px; color: #fff; pointer-events: none; min-width: 170px; }
+.ssgoals b { font: 800 13px var(--f-display); color: var(--amber); } .ssgoals div { display: flex; gap: 6px; justify-content: space-between; } .ssgoals div span { opacity: .7; } .ssgoals .done { color: #7ee2a8; }
+@media (orientation: portrait) and (max-width: 820px) { .ssgoals { top: auto; bottom: 330px; right: 8px; font-size: 11px; min-width: 140px; } }
+.road-steps { gap: 8px; flex-wrap: wrap; } .road-step { padding: 6px 12px; border-radius: 99px; background: var(--bg3); font-weight: 700; font-size: 13px; opacity: .6; } .road-step.on { background: var(--amber); color: #1a1300; opacity: 1; } .road-step.done { opacity: 1; border: 1px solid #1e5a39; }
+.road h2 { margin-top: 0; } .big-line { font: 800 22px var(--f-display); }
+.ticker-list { max-height: 220px; overflow: auto; margin: 10px 0; display: flex; flex-direction: column; gap: 2px; }
+.draft-reveal { text-align: center; } .draft-reveal .emb-big svg { width: 120px; height: 120px; } .draft-reveal .hub-title { font-size: 34px; }
+.tap-count { font: 800 34px var(--f-display); text-align: center; margin: 12px 0; } .tap-big { width: 100%; font-size: 28px; padding: 22px; user-select: none; touch-action: manipulation; }
+.perks { display: grid; gap: 8px; } .perk { display: grid; grid-template-columns: auto 1fr auto; gap: 2px 10px; align-items: center; padding: 8px 10px; border-radius: 10px; background: var(--bg3); border: 1px solid var(--line); cursor: pointer; }
+.perk span.small { grid-column: 2 / 4; } .perk .tier { font-weight: 800; font-size: 12px; } .perk.t0 { opacity: .55; } .perk.t1 .tier { color: #d08a4a; } .perk.t2 .tier { color: #cfd6de; } .perk.t3 .tier { color: #ffd23f; } .perk.eq { border-color: var(--amber); }
+.offers { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; } .offer { background: var(--bg3); border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 6px; }
